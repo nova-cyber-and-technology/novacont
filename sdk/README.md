@@ -14,10 +14,10 @@ npm install @novacont/sdk viem
 
 ```ts
 import { createPublicClient, http } from "viem";
-import { baseSepolia } from "viem/chains";
+import { base } from "viem/chains";
 import { NovaContClient, NATIVE_ETH_ADDRESS } from "@novacont/sdk";
 
-const publicClient = createPublicClient({ chain: baseSepolia, transport: http() });
+const publicClient = createPublicClient({ chain: base, transport: http() });
 const client = new NovaContClient({ publicClient });
 
 const agreement = await client.getAgreement(1n);
@@ -68,5 +68,5 @@ npm test             # vitest, most tests skip without TEST_RPC_URL set
 
 ## License
 
-MIT, see [LICENSE](../LICENSE.md) for why this differs from the PolyForm Shield license on the core contracts: the SDK's purpose is to make it easy for anyone to build *against* NovaCont, unlike the contract source, permissive licensing here supports adoption rather than working against it. This is a judgment call, not a legal necessity, revisit it if your priorities change.
+MIT, see [LICENSE](./LICENSE) for why this differs from the PolyForm Shield license on the core contracts: the SDK's purpose is to make it easy for anyone to build *against* NovaCont, unlike the contract source, permissive licensing here supports adoption rather than working against it. This is a judgment call, not a legal necessity, revisit it if your priorities change.
 

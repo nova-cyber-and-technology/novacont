@@ -1,19 +1,20 @@
 import { base, baseSepolia, sepolia } from "viem/chains";
 
 /**
- * Verified contract addresses across supported networks.
- * Ethereum Sepolia: 0x98B577d22710DaEA8c657dc415a591e6CD36B14a
+ * Verified contract addresses across supported networks. Base Sepolia has no deployment:
+ * the testnet contracts live on Ethereum Sepolia.
  */
 export const NOVACONT_ADDRESSES = {
-  [base.id]: "0x0000000000000000000000000000000000000000" as const,
+  [base.id]: "0xA0D508c9Fea823d8F0f2072f69Cc8A563A2B6C91" as const,
   [baseSepolia.id]: "0x0000000000000000000000000000000000000000" as const,
   [sepolia.id]: "0x98B577d22710DaEA8c657dc415a591e6CD36B14a" as const,
 };
 
+/** NovaJury is deployed on Base mainnet for testing; it does not handle live disputes yet. */
 export const NOVAJURY_ADDRESSES = {
-  [base.id]: "0x0000000000000000000000000000000000000000" as const,
+  [base.id]: "0x0B0aB07231b8B17331ff0C812e90ad372d17e25D" as const,
   [baseSepolia.id]: "0x0000000000000000000000000000000000000000" as const,
-  [sepolia.id]: "0x0000000000000000000000000000000000000000" as const,
+  [sepolia.id]: "0x973cEd7019d48128C7E620E66a283C573Bfe05C3" as const,
 };
 
 /** Native ETH is represented internally as address(0), confirmed directly in NovaCont.sol. */

@@ -23,7 +23,18 @@ Programmable settlement. Deterministic timeouts. No custodian, ever.
 
 ## Project Status
 
-NovaCont's core escrow contract is **live on Base mainnet and Base Sepolia testnet**, and has been operating for a while. `NovaJury`, the decentralized dispute resolution layer, is deployed but **not yet active**: disputes are currently resolved by a designated administrator (see [Security Model](#security-model)) until an established juror pool exists to take over. The contracts have **not yet completed a formal third-party audit** — read that section before committing significant funds.
+NovaCont's core escrow contract is **live on Base mainnet and Ethereum Sepolia testnet**, and has been operating for a while. `NovaJury`, the decentralized dispute resolution layer, is deployed but **not yet active**: disputes are currently resolved by a designated administrator (see [Security Model](#security-model)) until an established juror pool exists to take over. The contracts have **not yet completed a formal third-party audit** — read that section before committing significant funds.
+
+### Deployed contracts
+
+| Contract | Network | Address |
+| --- | --- | --- |
+| NovaCont | Base mainnet | [`0xA0D508c9Fea823d8F0f2072f69Cc8A563A2B6C91`](https://basescan.org/address/0xA0D508c9Fea823d8F0f2072f69Cc8A563A2B6C91) |
+| NovaJury | Base mainnet | [`0x0B0aB07231b8B17331ff0C812e90ad372d17e25D`](https://basescan.org/address/0x0B0aB07231b8B17331ff0C812e90ad372d17e25D) · deployed for testing, not yet handling live disputes |
+| NovaCont | Ethereum Sepolia | [`0x98B577d22710DaEA8c657dc415a591e6CD36B14a`](https://sepolia.etherscan.io/address/0x98B577d22710DaEA8c657dc415a591e6CD36B14a) |
+| NovaJury | Ethereum Sepolia | [`0x973cEd7019d48128C7E620E66a283C573Bfe05C3`](https://sepolia.etherscan.io/address/0x973cEd7019d48128C7E620E66a283C573Bfe05C3) |
+
+Always check that an address matches this table before sending funds to it.
 
 ---
 

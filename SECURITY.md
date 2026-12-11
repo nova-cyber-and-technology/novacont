@@ -13,8 +13,8 @@ NovaCont contracts are immutable once deployed, "supported version" means the cu
 | Network | Contract | Status |
 |---|---|---|
 | Base Mainnet | NovaCont.sol | ✅ Canonical, supported |
-| Base Sepolia | NovaCont.sol | ✅ Supported (testnet) |
-| Base Mainnet / Sepolia | NovaJury.sol | Deployed, not yet handling live disputes (see [Bug Bounty Scope](#bug-bounty-scope)) |
+| Ethereum Sepolia | NovaCont.sol | ✅ Supported (testnet) |
+| Base Mainnet / Ethereum Sepolia | NovaJury.sol | Deployed, not yet handling live disputes (see [Bug Bounty Scope](#bug-bounty-scope)) |
 
 > Current contract addresses are listed in the [README](./README.md). If you're reporting an issue, always confirm you're looking at the address listed there, not an address you found elsewhere, before reporting.
 
@@ -40,7 +40,7 @@ Include as much of the following as you can:
 
 Also include:
 
-- Network (Base Mainnet / Base Sepolia)
+- Network (Base Mainnet / Ethereum Sepolia)
 - Contract address (confirm it matches the one in the [README](./README.md))
 - Transaction hash and block number, if applicable
 - Function(s) involved
