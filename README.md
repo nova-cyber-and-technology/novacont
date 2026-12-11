@@ -1,17 +1,21 @@
 <div align="center">
 
-# NovaCont
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset=".github/assets/banner-dark.png" />
+  <img src=".github/assets/banner-light.png" alt="NovaCont" width="100%" />
+</picture>
+
 
 **A non-custodial escrow protocol for digital services and online agreements.**
 
 Programmable settlement. Deterministic timeouts. No custodian, ever.
 
-[![License: PolyForm Shield 1.0.0](https://img.shields.io/badge/license-PolyForm%20Shield%201.0.0-blue.svg)](./LICENSE.md)
-[![Network: Base](https://img.shields.io/badge/network-Base-0052FF.svg)](https://base.org)
-[![Status: Mainnet Live](https://img.shields.io/badge/status-mainnet%20live-brightgreen.svg)](#project-status)
-[![Audit: Unaudited](https://img.shields.io/badge/audit-unaudited-orange.svg)](#security-model)
+[![License: PolyForm Shield 1.0.0](https://img.shields.io/badge/license-PolyForm%20Shield%201.0.0-ffffff.svg?style=flat-square&labelColor=000000)](./LICENSE)
+[![Network: Base](https://img.shields.io/badge/network-Base-ffffff.svg?style=flat-square&labelColor=000000)](https://base.org)
+[![Status: Mainnet Live](https://img.shields.io/badge/status-mainnet%20live-ffffff.svg?style=flat-square&labelColor=000000)](#project-status)
+[![Audit: Unaudited](https://img.shields.io/badge/audit-unaudited-ffffff.svg?style=flat-square&labelColor=000000)](#security-model)
 
-[Documentation](https://docs.novatechnology.app) · [Security](./SECURITY.md) · [Contributing](./CONTRIBUTING.md)
+[Documentation](https://novacont.gitbook.io/nova-docs) · [Security](./SECURITY.md) · [Contributing](./CONTRIBUTING.md)
 
 </div>
 
@@ -143,7 +147,7 @@ For local deployment and testnet configuration, see the setup guide in [`docs/`]
 
 ## Quick Example
 
-The snippet below illustrates the interaction shape conceptually. It is **not a verified interface**, check [`sdk/`](./sdk) and the [documentation](https://docs.novatechnology.app) for exact method signatures before integrating.
+The snippet below illustrates the interaction shape conceptually. It is **not a verified interface**, check [`sdk/`](./sdk) and the [documentation](https://novacont.gitbook.io/nova-docs) for exact method signatures before integrating.
 
 ```solidity
 // Illustrative only, confirm exact signatures in /sdk and the docs.
@@ -241,7 +245,7 @@ Contributions are welcome, see [CONTRIBUTING.md](./CONTRIBUTING.md) for setup, w
 
 ## License
 
-Licensed under the [PolyForm Shield License 1.0.0](./LICENSE.md). You're free to read, audit, and build on this code for non-competing purposes; you can't use it to build or ship a competing escrow product or service.
+Licensed under the [PolyForm Shield License 1.0.0](./LICENSE). You're free to read, audit, and build on this code for non-competing purposes; you can't use it to build or ship a competing escrow product or service.
 
 ---
 
